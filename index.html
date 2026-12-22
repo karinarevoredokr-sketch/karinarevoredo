@@ -174,4 +174,14 @@ const cs=document.querySelectorAll('.calma'),de=document.documentElement;
 const set=c=>{de.classList.toggle('calmo',c);cs.forEach(b=>{b.setAttribute('aria-pressed',c);b.textContent=c?'Voltar às cores':'Modo calmo'});try{localStorage.calmo=c?1:''}catch{}};
 cs.forEach(b=>b.onclick=()=>set(!de.classList.contains('calmo')));try{if(localStorage.calmo)set(true)}catch{}
 $('copiar').onclick=async e=>{let ok='E-mail copiado';try{await navigator.clipboard.writeText('karinarevoredo.kr@gmail.com')}catch{ok='Selecione e copie acima'}e.target.textContent=ok;setTimeout(()=>e.target.textContent='Copiar e-mail',2500)};
+// entrar ou recarregar comeca sempre pela capa; o #contato so vale para quem clicou
+const limpa=()=>location.hash&&history.replaceState(null,'',location.pathname+location.search);
+const tipo=performance.getEntriesByType('navigation')[0]?.type;
+let interno=false;try{interno=new URL(document.referrer).origin===location.origin}catch{}
+if(tipo==='reload'||(tipo==='navigate'&&location.hash==='#contato'&&!interno)){
+limpa();history.scrollRestoration='manual';
+const topo=()=>scrollTo({top:0,behavior:'instant'});topo();
+addEventListener('load',()=>{topo();requestAnimationFrame(topo);setTimeout(()=>{history.scrollRestoration='auto'},300)});
+}else addEventListener('load',()=>setTimeout(limpa,300));
+addEventListener('hashchange',()=>setTimeout(limpa,50));
 }</script></body></html>
