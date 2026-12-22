@@ -1,402 +1,161 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karina Revoredo | Product Designer e UX Researcher</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Portfólio Karina Revoredo</title>
+<meta name="description" content="Karina Revoredo, Product Designer e UX Researcher. Antropóloga de formação, com projetos de saúde, produto e IA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23F4659F'%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(0 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(45 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(90 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(135 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(180 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(225 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(270 50 50)'/%3E%3Cpath d='M41 3H59L53 47H47Z' transform='rotate(315 50 50)'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="claude:search" content="Protótipo da página inicial de um portfólio de Product Designer e UX Researcher. Fundo rosa forte com um asterisco gigante que gira e mostra perguntas de produto, projetos em faixas de cor, uma equipe de agentes de IA apresentada em crachás e contato. Site pessoal, landing page, portfólio de design.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-  :root {
-    --bg: #131011;
-    --surface: #1c1a1a;
-    --surface-featured: #1c1a1a;
-    --border: #4b4446;
-    --border-strong: #6f6568;
-    --border-accent: #82194e;
-    --text-primary: #ffffff;
-    --text-body: #dbd8d9;
-    --text-secondary: #b6b0b2;
-    --text-muted: #8a8385;
-    --pink: #F14B9A;
-    --pink-soft: #f594ba;
-    --green: #4BF1A2;
-    --font-sans: 'Inter', -apple-system, sans-serif;
-    --font-editorial: 'Newsreader', Georgia, serif;
-    --radius: 10px;
-    --radius-lg: 12px;
-  }
+@font-face{font-family:"Familjen Grotesk";src:url(familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Newsreader;src:url(newsreader-italic.woff2) format("woff2");font-style:italic;font-weight:200 800;font-display:swap}
+:root{--sai:calc(-1*max(5vw,18px,(100vw - 1240px)/2));color-scheme:light;--rosa:#F4659F;--viva:#E3F04A;--vinho:#0B3D2F;--tinta:#0C1D17;--barro:#C4B2F7;--areia:#93CDB0;--claro:#FCD9E6;--papel:#FFFDFD}
+:root.calmo{--rosa:oklch(.89 .025 355);--viva:oklch(.62 .08 355);--vinho:oklch(.32 .025 355);--barro:oklch(.89 .018 40);--areia:oklch(.92 .014 70);--claro:oklch(.94 .008 355);--papel:oklch(.98 .003 355)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2,h3{font-weight:700;line-height:1;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(38px,6.4vw,84px)}
+.nota{font:italic 400 clamp(20px,2.3vw,28px)/1.25 Newsreader,Georgia,serif;letter-spacing:-.01em;max-width:30em;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.bt{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:99px;border:2px solid currentColor;background:none;color:inherit;font:700 17px/1.1 "Familjen Grotesk",sans-serif;text-decoration:none;cursor:pointer}
+.ch{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+svg{display:block}img{max-width:100%;display:block}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.calmo *,.calmo *::before{animation:none!important;transition:none!important}
+.as{display:inline-block;width:.5em;height:.5em;overflow:hidden;background:var(--e,currentColor);text-indent:9em;white-space:nowrap;vertical-align:.38em;margin-left:.06em;}.as,.nome::before{--u:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(0 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(45 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(90 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(135 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(180 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(225 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(270 50 50)'/%3E%3Cpath d='M41 3H59L53.2 47H46.8Z' transform='rotate(315 50 50)'/%3E%3C/svg%3E");-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+h1,h2{color:var(--t,var(--vinho))}
+mark{display:inline-block;background:var(--m,var(--viva));color:var(--mt,var(--tinta));font:italic 700 1.04em/.86 Newsreader,Georgia,serif;letter-spacing:-.045em;padding:.06em .16em .17em .12em;border-radius:.14em;transform:rotate(-2deg);margin:-.08em 0 -.1em}
+mark .as{--e:currentColor;width:.42em;height:.42em;vertical-align:.3em}
+.nota .as{--e:var(--a,currentColor)}#cutis,#ia{--a:var(--viva)}#processo,#diva,#adoto,#sobre{--a:var(--rosa)}#adoto{--a:var(--papel)}.nota{font-weight:500!important;color:var(--n,var(--vinho))}.nota .as{width:.72em;height:.72em;vertical-align:.12em;margin:0 .1em 0 0}
+.nome,nav b{display:inline-flex;align-items:center;gap:8px;background:var(--g,var(--vinho));color:var(--gt,var(--viva));border-radius:99px;padding:7px 17px 8px;font-weight:700;font-size:19px;line-height:1.1}
+.nome::before{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+nav a{font-weight:700;color:var(--vinho)}nav .bt{color:var(--vinho)}
+#cutis,#ia{--t:var(--papel);--n:var(--rosa);--g:var(--rosa);--gt:var(--tinta)}
+#ia{--m:var(--rosa)}#adoto,#glico,#sobre{--m:var(--rosa)}
+.calmo mark{transform:none}
+.lima{background:var(--viva);color:var(--tinta)!important;border-color:var(--tinta)}
+.mail{display:inline-block;font-weight:700;font-size:clamp(27px,4.6vw,60px);line-height:1.05;letter-spacing:-.04em;color:var(--vinho);text-decoration-thickness:3px;overflow-wrap:anywhere;margin-bottom:26px}
+footer .calma{min-height:44px;padding:8px 16px;font-size:15px}footer .in{align-items:center}
+@media(min-width:721px){footer .calma{display:none}}@media(max-width:720px){.hero nav .calma{display:none}.hero nav{flex-wrap:nowrap;gap:8px}.hero nav b{font-size:16px;padding:9px 13px;white-space:nowrap}.hero nav .bt{white-space:nowrap;padding:8px 13px}}
+</style></head><body>
 
-  html { scroll-behavior: smooth; }
-  * { box-sizing: border-box; }
-
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text-body);
-    font-family: var(--font-sans);
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
-
-  img, svg { max-width: 100%; }
-  a { color: inherit; }
-
-  .skip-link {
-    position: absolute; left: -999px; top: 0;
-    background: var(--pink); color: #270314;
-    padding: 10px 16px; z-index: 100; border-radius: 0 0 8px 0;
-  }
-  .skip-link:focus { left: 0; }
-
-  a:focus-visible, button:focus-visible {
-    outline: 2px solid var(--green);
-    outline-offset: 3px;
-  }
-
-  :root { --wrap-max: 760px; --wrap-pad: 28px; }
-  .wrap { max-width: var(--wrap-max); margin: 0 auto; padding: 0 var(--wrap-pad); position: relative; }
-
-  @media (min-width: 900px) { :root { --wrap-max: 980px; --wrap-pad: 40px; } }
-  @media (min-width: 1280px) { :root { --wrap-max: 1180px; --wrap-pad: 48px; } }
-  @media (min-width: 1600px) { :root { --wrap-max: 1440px; --wrap-pad: 56px; } }
-
-  .texture {
-    position: fixed; inset: 0; z-index: -1; opacity: 0.35; pointer-events: none;
-    background-image: radial-gradient(var(--border) 1px, transparent 1.4px);
-    background-size: 18px 18px;
-  }
-
-  header {
-    display: flex; justify-content: space-between; align-items: center; padding: 36px 0 60px;
-  }
-  .logo { font-size: 14px; font-weight: 500; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-primary); }
-  nav ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; font-size: 12px; letter-spacing: 0.5px; text-transform: uppercase; color: var(--text-secondary); }
-  nav a { text-decoration: none; }
-  nav a:hover { color: var(--text-primary); }
-
-  .eyebrow { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--text-muted); font-weight: 500; margin-bottom: 12px; }
-  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--pink); }
-
-  .hero { position: relative; padding-bottom: 56px; }
-  .hero-mark { position: absolute; top: 6px; right: 0; }
-
-  h1 {
-    font-family: var(--font-editorial); font-style: italic; font-weight: 400;
-    font-size: clamp(28px, 5vw, 40px); color: var(--text-primary); line-height: 1.28; margin: 0 0 18px; max-width: 15ch;
-  }
-  .hero p { font-size: 15px; color: var(--text-body); max-width: 52ch; margin: 0 0 26px; }
-
-  .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
-  .btn { font-size: 12px; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase; padding: 11px 22px; border-radius: 8px; text-decoration: none; display: inline-block; }
-  .btn-primary { background: var(--pink); color: #270314; border: none; transition: background 0.2s ease, transform 0.2s ease; }
-  .btn-primary:hover { background: var(--pink-soft); transform: translateY(-2px); }
-  .btn-secondary { background: transparent; color: var(--text-body); border: 1px solid var(--border-strong); transition: border-color 0.2s ease, transform 0.2s ease; }
-  .btn-secondary:hover { border-color: var(--text-secondary); transform: translateY(-2px); }
-
-  .section-label { display: flex; align-items: center; gap: 10px; margin: 64px 0 28px; }
-  .section-label .index { font-size: 11px; color: var(--pink); font-variant-numeric: tabular-nums; }
-  .section-label .rule { flex: 1; height: 1px; background: var(--border); }
-  .section-label .name { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
-
-  /* ===== Grid de projetos em cards ===== */
-  .projects-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 22px;
-    margin-bottom: 70px;
-  }
-
-  @media (min-width: 640px) {
-    .projects-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-
-  @media (min-width: 1280px) {
-    .projects-grid { gap: 32px; }
-    .project-card { padding: 36px; }
-  }
-
-  .project-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 28px;
-    display: flex;
-    flex-direction: column;
-    text-decoration: none;
-    transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
-  }
-  a.project-card:hover {
-    border-color: var(--border-accent);
-    transform: translateY(-3px);
-    background: rgba(255, 255, 255, 0.03);
-  }
-
-  .project-card .card-mark {
-    width: 34px; height: 34px; margin-bottom: 18px; opacity: 0.9;
-  }
-
-  .project-card .tag {
-    display: inline-block; font-size: 10px; font-weight: 500; letter-spacing: 0.6px;
-    text-transform: uppercase; color: var(--pink-soft); margin-bottom: 10px;
-  }
-
-  .project-card h2 {
-    font-family: var(--font-editorial); font-weight: 400;
-    font-size: clamp(19px, 2.4vw, 23px); color: var(--text-primary); margin: 0 0 10px;
-  }
-
-  .project-card p {
-    font-size: 13.5px; color: var(--text-secondary); margin: 0 0 22px; flex-grow: 1;
-  }
-
-  .project-card .link-arrow {
-    font-size: 12px; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase;
-    color: var(--pink); text-decoration: none; margin-top: auto;
-  }
-  a.project-card:hover .link-arrow { color: var(--pink-soft); }
-
-  .status-pill {
-    display: inline-flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 500;
-    letter-spacing: 0.5px; text-transform: uppercase; color: var(--text-muted);
-    border: 1px solid var(--border-strong); border-radius: 20px; padding: 4px 10px; margin-bottom: 16px;
-    align-self: flex-start;
-  }
-  .status-pill .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green); }
-
-  .glico-facts {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: auto;
-  }
-  .glico-facts .fact {
-    display: flex;
-    gap: 8px;
-    align-items: baseline;
-  }
-  .glico-facts .fact .label {
-    font-size: 10px; letter-spacing: 0.5px; text-transform: uppercase; color: var(--text-muted);
-    flex-shrink: 0; width: 64px;
-  }
-  .glico-facts .fact .value {
-    font-size: 12.5px; color: var(--text-body); line-height: 1.4;
-  }
-
-  .about-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border-strong); margin-bottom: 20px; flex-shrink: 0; }
-  .about-text p { max-width: 60ch; margin: 0 0 14px; }
-  .about-text p:last-child { margin-bottom: 0; }
-
-  footer {
-    margin-top: 70px; padding: 28px 0 44px; border-top: 1px solid var(--border);
-    font-size: 12px; color: var(--text-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-  }
-  footer a { text-decoration: none; color: var(--text-secondary); }
-  footer a:hover { color: var(--text-primary); }
-
-  @media (max-width: 520px) {
-    header { flex-direction: column; align-items: flex-start; gap: 16px; }
-    nav ul { gap: 16px; flex-wrap: wrap; }
-    .hero-mark { display: none; }
-  }
-
-  @media (min-width: 900px) {
-    .hero-mark { width: 84px; height: 84px; top: 0; }
-    h1 { max-width: 17ch; }
-    .about-content { display: flex; align-items: flex-start; gap: 40px; }
-    .about-photo { margin-bottom: 0; }
-  }
-
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-
-  /* ===== Sobre em destaque ===== */
-  .about-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: start; margin-bottom: 20px; }
-  .about-figure { margin: 0; position: relative; }
-  .about-figure img { display: block; width: 100%; max-width: 340px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px; border: 1px solid var(--border-strong); }
-  .about-figure::after { content: ""; position: absolute; inset: 12px auto -12px 12px; width: 100%; max-width: 340px; border: 1px solid var(--border-accent); border-radius: 22px; z-index: -1; }
-  .about-title { font-family: var(--font-editorial); font-style: italic; font-weight: 400; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.2; color: var(--text-primary); margin: 0 0 14px; }
-  .about-lead { font-size: 16.5px; color: var(--text-primary); max-width: 52ch; }
-  .about-body p { max-width: 60ch; margin: 0 0 14px; }
-  .about-facts { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 26px 0; padding: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-  .about-facts dt { font-size: 10px; letter-spacing: .8px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px; }
-  .about-facts dd { margin: 0; font-size: 14px; color: var(--text-primary); }
-  .about-label { font-size: 10px; letter-spacing: .8px; text-transform: uppercase; color: var(--text-muted); margin: 0 0 10px !important; }
-  .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; padding: 0; }
-  .chips li { font-size: 12.5px; color: var(--text-body); border: 1px solid var(--border-strong); border-radius: 999px; padding: 6px 14px; }
-  .about-cta { margin-top: 6px; }
-  .about-mail { font-size: 13px; color: var(--text-secondary); margin: 14px 0 0 !important; }
-  .about-mail a { color: var(--text-primary); text-underline-offset: 3px; }
-  .about-mail a:hover { color: var(--pink-soft); }
-  @media (min-width: 720px) { .about-facts { grid-template-columns: repeat(2, 1fr); gap: 28px; } }
-  @media (min-width: 900px) {
-    .about-grid { grid-template-columns: 340px 1fr; gap: 56px; align-items: center; }
-  }
+<style>
+.hero{background:var(--rosa);position:relative;overflow:hidden;padding-top:22px;padding-bottom:clamp(28px,4vw,52px)}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;font-weight:500}
+nav b{font-size:20px;letter-spacing:-.02em;margin-right:auto}
+nav a{text-decoration:none;padding:11px 0}nav a:hover{text-decoration:underline}
+nav .bt{min-height:44px;padding:8px 16px;font-size:15px}
+.hero h1{font-size:clamp(56px,11.6vw,164px);line-height:.86;letter-spacing:-.055em;margin-top:clamp(48px,8vw,104px);position:relative;pointer-events:none}
+.giro{position:absolute;right:-13vw;top:clamp(70px,2vw,90px);width:clamp(320px,56vw,860px);color:var(--vinho);border:0;background:none;padding:0;cursor:pointer;border-radius:50%}
+.giro svg{width:100%;transition:transform 1.1s cubic-bezier(.2,.9,.2,1)}
+.giro path:first-child{fill:var(--viva)}
+.pe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 6vw;margin-top:clamp(32px,5vw,64px);align-items:end;position:relative}
+.perg{background:var(--papel);border-radius:4px 28px 28px 28px;padding:20px 24px;justify-self:end;width:min(100%,430px)}
+.perg p{font-size:15px}.perg strong{display:block;font-size:clamp(23px,2.5vw,30px);line-height:1.08;letter-spacing:-.025em;margin:6px 0 14px;min-height:2.2em}
+.hero .cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:720px){.pe{grid-template-columns:minmax(0,1fr)}.perg{justify-self:stretch;width:100%}.giro{top:84px;right:-24vw;width:92vw}nav a:not(.bt){display:none}.hero h1{margin-top:88vw}}
 </style>
-</head>
-<body>
+<header class="hero" id="topo"><button class="giro" id="giro" aria-label="Girar o asterisco e ver outra pergunta"><svg id="gsvg" viewBox="0 0 100 100" aria-hidden="true"></svg></button>
+<div class="in"><nav aria-label="Principal"><b>Karina Revoredo<i class="as">*</i></b><a href="#projetos">Projetos</a><a href="#ia">IA</a><a href="#processo">Processo</a><a href="#sobre">Sobre</a><button class="bt calma" aria-pressed="false">Modo calmo</button><a class="bt lima" href="#contato">Vamos conversar</a></nav>
+<h1>Todo<br>produto<br>tem um<br><mark>asterisco<i class="as">*</i></mark></h1>
+<div class="pe"><div><p class="nota"><i class="as">*</i> É ali que mora a vida real das pessoas. Sou Product Designer, antropóloga, e começo por ele.</p><div class="cta"><a class="bt ch" href="#projetos">Ver projetos</a></div></div>
+<div class="perg" aria-live="polite"><p>Antes de desenhar, eu pergunto:</p><strong id="q">Quem ficou de fora desta tela?</strong><button class="bt" id="outra">Girar o asterisco</button></div></div></div></header>
 
-<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
-<div class="texture" aria-hidden="true"></div>
+<style>
+.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 6vw;align-items:center}
+.faixa{padding-block:0;overflow:hidden}.faixa .tx{padding-block:clamp(48px,7vw,100px)}
+.faixa h2{font-size:clamp(38px,5.4vw,72px);margin:14px 0 20px}
+dl{display:grid;gap:12px;margin:28px 0}dl div{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:12px;border-top:2px solid currentColor;padding-top:10px}dt{font-weight:700}
+#cutis{background:var(--vinho);color:#fff}#cutis .campo{align-self:stretch;margin-right:var(--sai);min-height:380px;overflow:hidden;position:relative}#cutis .campo svg{position:absolute;inset:0;width:100%;height:100%}
+#adoto{background:var(--areia)}#diva{background:var(--claro)}
+.telas{display:flex;gap:18px;align-self:stretch;justify-content:center}
+.telas img{width:46%;height:auto;align-self:flex-start;border-radius:22px;max-width:270px}.telas img:first-child{margin-top:clamp(56px,9vw,130px)}.telas img:last-child{margin-top:-46px}
+#adoto .telas img{background:#f4f2ef}
+#glico{background:var(--barro);padding-block:clamp(36px,5vw,64px)}#glico .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 6vw;align-items:end}#glico h2{font-size:clamp(32px,4.4vw,56px)}
+@media(max-width:720px){.pj,#glico .in{grid-template-columns:minmax(0,1fr)}.faixa .tx{padding-bottom:0}.faixa .tx:last-child{padding:0 0 56px}#cutis .campo{margin-left:var(--sai);min-height:320px}.telas{max-height:430px;overflow:hidden;margin-top:8px}.telas img:first-child{margin-top:20px}.telas img:last-child{margin-top:64px}dl div{grid-template-columns:5.4em minmax(0,1fr)}}
+</style>
+<div id="projetos">
+<section class="faixa" id="cutis"><div class="in pj"><div class="tx"><p class="nome">CUTIScan</p><h2>Uma IA que olha a pele e <mark>apoia</mark> a triagem<i class="as">*</i></h2><p class="nota"><i class="as">*</i> Apoia. Quem cuida continua sendo gente.</p>
+<dl><div><dt>Problema</dt><dd>Doenças de pele negligenciadas, vistas primeiro por agentes de saúde e médicos generalistas.</dd></div><div><dt>Meu papel</dt><dd>Única designer: pesquisa, jornada, protótipo, testes, design system e campo.</dd></div><div><dt>Hoje</dt><dd>Projeto do Einstein pelo PROADI-SUS. O estudo completo entra depois da divulgação oficial, prevista para 2027.</dd></div></dl>
+<a class="bt" href="case-study-cutiscan.html">Ver o projeto</a></div><div class="campo"><svg id="scan" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Campo de asteriscos com um deles em destaque dentro de um círculo"></svg></div></div></section>
 
-<div class="wrap">
-  <header>
-    <span class="logo">Karina Revoredo</span>
-    <nav aria-label="Navegação principal">
-      <ul>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
+<section class="faixa" id="adoto"><div class="in pj"><div class="telas"><img src="adoto-tela-triagem.webp" alt="Tela do Adotô: adote com segurança"><img src="adoto-tela-home-2.webp" alt="Tela do Adotô com um cachorro em destaque"></div><div class="tx"><p class="nome">Adotô</p><h2>30 pessoas testaram. O app <mark>mudou<i class="as">*</i></mark></h2><p class="nota"><i class="as">*</i> Foto não bastava, entrou vídeo. A dúvida vinha depois da adoção, entrou um canal de apoio.</p>
+<dl><div><dt>Problema</dt><dd>Fazer a adoção dar certo depois que o animal chega em casa.</dd></div><div><dt>Time</dt><dd>Gabriela, Karina e Luana, com uma ONG de adoção.</dd></div><div><dt>Método</dt><dd>Teste de usabilidade com cerca de 30 pessoas.</dd></div></dl>
+<a class="bt" href="case-study-adocao-pets.html">Ver o estudo</a></div></div></section>
+
+<section class="faixa" id="diva"><div class="in pj"><div class="tx"><p class="nome">Diva Sensata</p><h2>Primeiro o <mark>sonho,</mark> depois a planilha<i class="as">*</i></h2><p class="nota"><i class="as">*</i> A primeira tela pergunta o que a pessoa quer viver. O valor vem na sequência.</p>
+<dl><div><dt>Problema</dt><dd>Organizar o dinheiro sendo mãe solo, sem levar bronca do aplicativo.</dd></div><div><dt>Decisão</dt><dd>Metas viram sonhos e cada avanço aparece na tela.</dd></div><div><dt>Hoje</dt><dd>Projeto autoral em andamento. O próximo passo é testar com mães solo.</dd></div></dl>
+<a class="bt" href="case-study-financas-maes-solo.html">Ver o estudo</a></div><div class="telas"><img src="financas-tela-metas.webp" alt="Tela de metas da Diva Sensata: vamos sonhar juntas"><img src="financas-tela-progresso.webp" alt="Tela de progresso da Diva Sensata: você vai chegar lá"></div></div></section>
+
+<section id="glico"><div class="in"><div><p class="nome">App glicogenose</p><h2>Doença rara, informação <mark>espalhada<i class="as">*</i></mark></h2></div><p class="nota"><i class="as">*</i> Em andamento, em parceria com o SUS. O estudo entra aqui quando o projeto terminar.</p></div></section>
 </div>
 
-<main id="conteudo">
+<style>
+#ia{background:var(--tinta);color:#fff}
+.topo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 6vw;align-items:end;margin-bottom:clamp(36px,5vw,68px)}
+.time{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;padding:0}
+.time li{background:var(--c);color:var(--tinta);border-radius:16px;padding:14px 16px 20px;display:flex;flex-direction:column}
+.time li::before{content:"";width:44px;height:9px;border-radius:9px;background:var(--tinta);margin:0 auto 16px}
+.time svg{width:min(100%,170px);margin:4px auto 18px;color:var(--d)}
+.time h3{font-size:clamp(24px,2.1vw,29px)}.time p{font-size:16px;line-height:1.35;margin-top:8px}
+.time .eu{margin-top:auto;padding-top:14px}.time .eu b{display:block}
+@media(max-width:1000px){.time{grid-template-columns:repeat(6,minmax(0,1fr))}.time li{grid-column:span 2}.time li:nth-child(n+4){grid-column:span 3}}
+@media(max-width:720px){.topo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.time li,.time li:nth-child(n+4){grid-column:1/-1;display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:16px}.time li::before{grid-column:1/-1}.time svg{grid-row:2/5;margin:0}.time li>:not(svg){grid-column:2}.time li::before{grid-column:1/-1!important}}
+</style>
+<section id="ia"><div class="in"><div class="topo"><h2>Minha equipe de IA tem nome e <mark>crachá<i class="as">*</i></mark></h2><p class="nota"><i class="as">*</i> Crachá de estagiário. Eles preparam, eu confiro, e quem assina a decisão sou eu.</p></div>
+<ul class="time">
+<li style="--c:var(--rosa);--d:var(--vinho)"><svg data-n="8"></svg><h3>Claudinho</h3><p>Organiza as entregas e distribui as tarefas da equipe.</p><p class="eu"><b>Fica comigo</b>O que vem primeiro.</p></li>
+<li style="--c:var(--areia);--d:var(--vinho)"><svg data-n="5"></svg><h3>Marocas</h3><p>Agrupa entrevistas em temas, sempre com a fala original.</p><p class="eu"><b>Fica comigo</b>O que aquilo significa.</p></li>
+<li style="--c:var(--barro);--d:var(--vinho)"><svg data-n="7"></svg><h3>Manoel</h3><p>Monta roteiros e tarefas de teste sem pergunta viciada.</p><p class="eu"><b>Fica comigo</b>A conversa com a pessoa.</p></li>
+<li style="--c:var(--claro);--d:var(--rosa)"><svg data-n="6"></svg><h3>Picasso</h3><p>Revisa telas e fluxos com heurísticas e acessibilidade.</p><p class="eu"><b>Fica comigo</b>O que vale corrigir.</p></li>
+<li style="--c:var(--papel);--d:var(--vinho)"><svg data-n="12"></svg><h3>Jorginho</h3><p>Documenta pesquisas e padroniza os modelos do time.</p><p class="eu"><b>Fica comigo</b>O que pode ser compartilhado.</p></li>
+</ul></div></section>
 
-  <div class="wrap">
-    <section class="hero" aria-label="Introdução">
-      <svg class="hero-mark" width="54" height="54" viewBox="0 0 100 100" aria-hidden="true">
-        <g fill="#F14B9A">
-          <ellipse cx="50" cy="18" rx="8" ry="18"></ellipse>
-          <ellipse cx="50" cy="82" rx="8" ry="18"></ellipse>
-          <ellipse cx="18" cy="50" rx="18" ry="8"></ellipse>
-          <ellipse cx="82" cy="50" rx="18" ry="8"></ellipse>
-          <ellipse cx="27" cy="27" rx="8" ry="17" transform="rotate(45 27 27)"></ellipse>
-          <ellipse cx="73" cy="73" rx="8" ry="17" transform="rotate(45 73 73)"></ellipse>
-          <ellipse cx="73" cy="27" rx="8" ry="17" transform="rotate(-45 73 27)"></ellipse>
-          <ellipse cx="27" cy="73" rx="8" ry="17" transform="rotate(-45 27 73)"></ellipse>
-        </g>
-      </svg>
+<style>
+.passos{list-style:none;padding:0;border-bottom:3px solid}
+.passos li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:8px 4vw;align-items:center;border-top:3px solid;padding:18px 0}
+.passos h3{font-size:clamp(32px,4.6vw,60px)}.passos span{display:inline-block;background:var(--rosa);border-radius:99px;padding:5px 14px;margin:3px 4px 3px 0;font-weight:500}
+@media(max-width:720px){.passos li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="processo"><div class="in"><div class="topo"><h2>Ninguém faz produto <mark>sozinho<i class="as">*</i></mark></h2><p class="nota"><i class="as">*</i> Por isso cada etapa mostra quem está na sala.</p></div>
+<ol class="passos">
+<li><h3>Escutar</h3><p>Entrevista, campo e o que a pessoa já faz hoje sem o produto.</p><div><span>Usuários</span><span>Quem atende</span></div></li>
+<li><h3>Escolher</h3><p>Impacto, esforço e viabilidade para decidir o que entra agora.</p><div><span>Produto</span><span>Engenharia</span></div></li>
+<li><h3>Desenhar</h3><p>Fluxo, protótipo e componentes que o time consegue construir.</p><div><span>Engenharia</span><span>Design</span></div></li>
+<li><h3>Testar</h3><p>Tarefa real, com gente real. O que trava volta para o desenho.</p><div><span>Usuários</span><span>Produto</span></div></li>
+<li><h3>Acompanhar</h3><p>Ver o uso de verdade e decidir o próximo ajuste.</p><div><span>Dados</span><span>Produto</span></div></li>
+</ol></div></section>
 
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Product Designer e UX Researcher</p>
-      <h1>Eu escuto pessoas pra que produtos façam sentido pra elas</h1>
-      <p>Antropóloga de formação, hoje traduzo comportamento humano em decisões de produto. Pesquisa como ponto de partida, nunca como formalidade.</p>
-      <div class="btn-row">
-        <a href="#projetos" class="btn btn-primary">Ver estudos de caso</a>
-        <a href="#sobre" class="btn btn-secondary">Sobre mim</a>
-      </div>
-    </section>
-  </div>
+<style>
+#sobre{background:var(--claro);padding-block:0}#sobre .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px 6vw;align-items:center}
+.foto{align-self:stretch;margin-left:var(--sai);position:relative;min-height:420px}.foto img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.foto svg{position:absolute;right:-60px;bottom:-40px;width:190px;color:var(--viva)}
+#sobre .tx{padding-block:clamp(48px,7vw,100px);display:grid;gap:20px}#sobre .tx p:not(.nota){max-width:34em}
+#contato{background:var(--rosa);position:relative;overflow:hidden}#contato h2{font-size:clamp(46px,8.6vw,124px);line-height:.9;letter-spacing:-.05em;max-width:9.5em}
+#contato .nota{margin:28px 0}#contato .l{display:flex;flex-wrap:wrap;gap:10px}#contato>svg{position:absolute;right:-9vw;top:-12vw;width:40vw;color:var(--vinho)}#contato .in{position:relative;z-index:1}
+#contato .bt{overflow-wrap:anywhere}footer{background:var(--tinta);color:#fff;padding-block:26px}footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media(max-width:720px){#sobre .in{grid-template-columns:minmax(0,1fr)}.foto{margin-inline:var(--sai);min-height:440px}.foto svg{right:-20px;width:140px}#sobre .tx{padding-top:16px}#contato{padding-top:34vw}}
+</style>
+<section id="sobre"><div class="in"><div class="foto"><img src="karina-sobre.webp" alt="Karina Revoredo, de óculos e cabelo cacheado curto"><svg data-n="8"></svg></div><div class="tx"><h2><mark>Escuto</mark> primeiro, desenho depois<i class="as">*</i></h2><p class="nota"><i class="as">*</i> Culpa da antropologia.</p><p>Sou Product Designer e UX Researcher em projetos de saúde. Meu trabalho é entender como as pessoas vivem e decidem, para que o produto caiba na vida delas.</p><p>Levei esse olhar para o UX com a pós-graduação pela PUC. Hoje uso IA para preparar o terreno mais rápido e ganhar tempo para o que ela não faz: sentar com alguém e ouvir.</p></div></div></section>
 
-  <section id="pesquisa" aria-label="Projetos">
-    <div class="wrap">
-      <div class="section-label">
-        <span class="index">01</span>
-        <span class="rule"></span>
-        <span class="name">Projetos</span>
-      </div>
+<section id="contato"><svg data-n="8"></svg><div class="in"><h2>Me conta o <mark>asterisco</mark> do seu produto<i class="as">*</i></h2><p class="nota"><i class="as">*</i> Aquela parte que ninguém colocou no slide.</p><a class="mail" href="mailto:karinarevoredo.kr@gmail.com">karinarevoredo.kr<wbr>@gmail.com</a><div class="l"><button class="bt ch" id="copiar" aria-live="polite">Copiar e-mail</button><a class="bt" href="https://www.linkedin.com/in/karina-revoredo/">LinkedIn</a></div></div></section>
+<footer><div class="in"><span>© 2026 Karina Revoredo</span><button class="bt calma" aria-pressed="false">Modo calmo</button><span>* Site pensado por mim e programado com ajuda de IA.</span></div></footer>
 
-      <div class="projects-grid" id="projetos">
-
-        <!-- CUTIScan -->
-        <a href="case-study-cutiscan.html" class="project-card">
-          <svg class="card-mark" viewBox="0 0 100 100" aria-hidden="true">
-            <g fill="#F14B9A">
-              <ellipse cx="50" cy="18" rx="8" ry="18"></ellipse>
-              <ellipse cx="50" cy="82" rx="8" ry="18"></ellipse>
-              <ellipse cx="18" cy="50" rx="18" ry="8"></ellipse>
-              <ellipse cx="82" cy="50" rx="18" ry="8"></ellipse>
-              <ellipse cx="27" cy="27" rx="8" ry="17" transform="rotate(45 27 27)"></ellipse>
-              <ellipse cx="73" cy="73" rx="8" ry="17" transform="rotate(45 73 73)"></ellipse>
-              <ellipse cx="73" cy="27" rx="8" ry="17" transform="rotate(-45 73 27)"></ellipse>
-              <ellipse cx="27" cy="73" rx="8" ry="17" transform="rotate(-45 27 73)"></ellipse>
-            </g>
-          </svg>
-          <span class="tag">Pesquisa de campo + design de ponta a ponta</span>
-          <h2>CUTIScan</h2>
-          <p>App de apoio à triagem de doenças de pele negligenciadas. Fui a única designer, da pesquisa à interface. Estudo completo após a divulgação oficial, prevista para 2027.</p>
-          <span class="link-arrow">Ver página do projeto →</span>
-        </a>
-
-        <!-- Adotô -->
-        <a href="case-study-adocao-pets.html" class="project-card">
-          <span class="tag">Teste de usabilidade</span>
-          <h2>Adotô</h2>
-          <p>App acadêmico de adoção de pets, testado com cerca de 30 pessoas. O teste levou a vídeos dos animais e a um canal de apoio pós-adoção.</p>
-          <span class="link-arrow">Ver estudo →</span>
-        </a>
-
-        <!-- Finanças mães solo -->
-        <a href="case-study-financas-maes-solo.html" class="project-card">
-          <span class="tag">Discovery autoral</span>
-          <h2>Finanças de mães solo</h2>
-          <p>Pesquisa com público próprio para mapear metas, hábitos e conquistas financeiras dessa jornada.</p>
-          <span class="link-arrow">Ver estudo →</span>
-        </a>
-
-        <!-- Glicogenose: em andamento, sem link -->
-        <div class="project-card project-card--glico">
-          <span class="tag">Pesquisa documental + entrevistas</span>
-          <h2>App glicogenose</h2>
-          <span class="status-pill"><span class="dot" aria-hidden="true"></span> Em andamento</span>
-          <div class="glico-facts">
-            <div class="fact">
-              <span class="label">Problema</span>
-              <span class="value">Doença rara sem protocolo clínico nacional único.</span>
-            </div>
-            <div class="fact">
-              <span class="label">Método</span>
-              <span class="value">Pesquisa documental + entrevistas de campo.</span>
-            </div>
-            <div class="fact">
-              <span class="label">Status</span>
-              <span class="value">Projeto em parceria com o SUS. O estudo completo entra aqui quando ele for concluído.</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <section id="sobre" aria-label="Sobre">
-      <div class="section-label">
-        <span class="index">02</span>
-        <span class="rule"></span>
-        <span class="name">Sobre</span>
-      </div>
-
-      <div class="about-grid">
-        <figure class="about-figure">
-          <img src="karina-sobre.webp" width="900" height="1125" alt="Retrato de Karina Revoredo com um leve sorriso, óculos de armação tartaruga e cabelo cacheado curto" loading="lazy">
-        </figure>
-
-        <div class="about-body">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Karina Revoredo</p>
-          <h2 class="about-title">Escuto primeiro, desenho depois</h2>
-          <p class="about-lead">Sou antropóloga e trabalho como Product Designer e UX Researcher em projetos de saúde. Meu trabalho é entender como as pessoas vivem e decidem, para que o produto caiba na vida delas.</p>
-          <p>Comecei na antropologia, onde aprendi a observar com paciência, e levei esse olhar para o UX com a pós-graduação pela PUC. Fora do meu emprego principal, faço estudos autorais de discovery, como o de finanças para mães solo.</p>
-
-          <ul class="chips">
-            <li>Entrevistas</li>
-            <li>Pesquisa de campo</li>
-            <li>Testes de usabilidade</li>
-            <li>Card sorting</li>
-            <li>Síntese de insights</li>
-          </ul>
-
-          <div class="btn-row about-cta">
-            <a href="mailto:karinarevoredo.kr@gmail.com" class="btn btn-primary">Vamos conversar</a>
-            <a href="https://www.linkedin.com/in/karina-revoredo/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
-          </div>
-          <p class="about-mail">ou escreva para <a href="mailto:karinarevoredo.kr@gmail.com">karinarevoredo.kr@gmail.com</a></p>
-      </div>
-    </section>
-  </div>
-
-</main>
-
-<div class="wrap">
-  <footer id="contato">
-    <span>© 2026 Karina Revoredo</span>
-    <div style="display:flex; gap:20px;">
-      <a href="mailto:karinarevoredo.kr@gmail.com">karinarevoredo.kr@gmail.com</a>
-      <a href="https://www.linkedin.com/in/karina-revoredo/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </footer>
-</div>
-
-</body>
-</html>
+<script>{
+const $=i=>document.getElementById(i);
+const pet=(n,w=9)=>Array.from({length:n},(_,i)=>`<path d="M${50-w} 3H${50+w}L${50+w*.36} 47H${50-w*.36}Z" fill="currentColor" transform="rotate(${i*360/n} 50 50)"/>`).join('');
+$('gsvg').innerHTML=pet(8);
+document.querySelectorAll('svg[data-n]').forEach(s=>{const n=+s.dataset.n;s.setAttribute('viewBox','0 0 100 100');s.setAttribute('aria-hidden','true');s.innerHTML=pet(n,{5:13,6:12,7:10,8:9,12:6}[n])});
+let g='';for(let y=0;y<7;y++)for(let x=0;x<6;x++){if(x==3&&y==3)continue;g+=`<svg x="${x*100+8}" y="${y*100+8}" width="84" height="84" viewBox="0 0 100 100" color="var(--rosa)" opacity="${(x*7+y*5)%4?1:.45}">${pet(8,8.5)}</svg>`}
+$('scan').innerHTML=g+`<circle cx="350" cy="350" r="118" fill="var(--viva)"/><svg x="260" y="260" width="180" height="180" viewBox="0 0 100 100" color="var(--vinho)">${pet(8,8.5)}</svg><circle cx="350" cy="350" r="118" fill="none" stroke="var(--papel)" stroke-width="10"/>`;
+const qs=['Quem ficou de fora desta tela?','E se a IA errar, quem percebe?','O que a pessoa faz hoje, sem o app?','O que acontece depois do botão?','Isso resolve ou só enfeita?','Funciona no celular velho e com pressa?','Como vamos saber que deu certo?','Precisa mesmo ser um app?'];
+let k=0;const gira=()=>{k++;$('gsvg').style.transform=`rotate(${k*45}deg)`;$('q').textContent=qs[k%8]};
+$('giro').onclick=$('outra').onclick=gira;
+const cs=document.querySelectorAll('.calma'),de=document.documentElement;
+const set=c=>{de.classList.toggle('calmo',c);cs.forEach(b=>{b.setAttribute('aria-pressed',c);b.textContent=c?'Voltar às cores':'Modo calmo'});try{localStorage.calmo=c?1:''}catch{}};
+cs.forEach(b=>b.onclick=()=>set(!de.classList.contains('calmo')));try{if(localStorage.calmo)set(true)}catch{}
+$('copiar').onclick=async e=>{let ok='E-mail copiado';try{await navigator.clipboard.writeText('karinarevoredo.kr@gmail.com')}catch{ok='Selecione e copie acima'}e.target.textContent=ok;setTimeout(()=>e.target.textContent='Copiar e-mail',2500)};
+}</script></body></html>
